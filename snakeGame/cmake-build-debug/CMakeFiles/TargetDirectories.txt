@@ -1,0 +1,3 @@
+/Users/reshminkumarasinghe/Desktop/snakeGame/cmake-build-debug/CMakeFiles/snakeGame.dir
+/Users/reshminkumarasinghe/Desktop/snakeGame/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/reshminkumarasinghe/Desktop/snakeGame/cmake-build-debug/CMakeFiles/rebuild_cache.dir
