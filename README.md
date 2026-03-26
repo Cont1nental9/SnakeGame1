@@ -1,2 +1,2 @@
-# SnakeGame1
-A slow snake game coded using c++
+# GamesUsingC/C++&Python
+Games coded using c++ & python 
